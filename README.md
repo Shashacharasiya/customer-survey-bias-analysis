@@ -57,6 +57,14 @@ This project analyses geographical representation bias in customer survey respon
 ## Dashboard
 The dashboard includes four KPI cards, a geographical representation comparison chart, a statistical weights chart and a weighted versus unweighted UPI usage chart.
 
+### Dashboard Overview
+
+![Dashboard Overview](dashboard_part1.png)
+
+### Statistical Weighting and Key Findings
+
+![Weighted Analysis](dashboard_part2.png)
+
 ## Limitations
 Geographical weighting helps address unequal block representation but does not necessarily eliminate nonresponse bias. Missing UPI responses may still affect the final estimate.
 
